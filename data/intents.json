@@ -1,0 +1,177 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello 👋 Welcome to the shopping mall! What are you looking for today?"
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "assist",
+        "support",
+        "what can you do",
+        "how can you help"
+      ],
+      "responses": [
+        "I can help you find shops, food court, cinema, restrooms, parking, offers and mall timings."
+      ]
+    },
+
+    {
+      "tag": "mall_timings",
+      "patterns": [
+        "mall timings",
+        "opening time",
+        "closing time",
+        "when does the mall open",
+        "when does the mall close"
+      ],
+      "responses": [
+        "The shopping mall is open every day from 10 AM to 10 PM."
+      ]
+    },
+
+    {
+      "tag": "food_court",
+      "patterns": [
+        "food court",
+        "restaurants",
+        "food",
+        "where can i eat"
+      ],
+      "responses": [
+        "The food court is located on the 3rd floor. You can find restaurants, fast food, and cafés there."
+      ]
+    },
+
+    {
+      "tag": "electronics",
+      "patterns": [
+        "electronics",
+        "mobile shop",
+        "laptop store",
+        "electronics shops"
+      ],
+      "responses": [
+        "Electronics and mobile stores are available on the 2nd floor."
+      ]
+    },
+
+    {
+      "tag": "clothing",
+      "patterns": [
+        "clothes",
+        "clothing",
+        "fashion",
+        "dress shop"
+      ],
+      "responses": [
+        "Clothing and fashion stores are located on the 1st floor."
+      ]
+    },
+
+    {
+      "tag": "offers",
+      "patterns": [
+        "offers",
+        "discount",
+        "discounts",
+        "sale",
+        "any offers",
+        "today offers"
+      ],
+      "responses": [
+        "Yes ✅ Currently, fashion and electronics stores are offering discounts up to 30–50%.",
+        "Seasonal sales are going on in many shops, especially clothing and electronics sections."
+      ]
+    },
+
+    {
+      "tag": "restroom",
+      "patterns": [
+        "restroom",
+        "restrooms",
+        "washroom",
+        "toilet",
+        "bathroom"
+      ],
+      "responses": [
+        "Restrooms are available on every floor, located near the elevators and escalators."
+      ]
+    },
+
+    {
+      "tag": "parking",
+      "patterns": [
+        "parking",
+        "parking facility",
+        "where can i park"
+      ],
+      "responses": [
+        "Parking is available in the basement. Separate areas are provided for cars and bikes."
+      ]
+    },
+
+    {
+      "tag": "cinema",
+      "patterns": [
+        "cinema",
+        "movie",
+        "movie theatre",
+        "theatre",
+        "where is cinema"
+      ],
+      "responses": [
+        "The cinema theatre is located on the top floor of the shopping mall."
+      ]
+    },
+
+    {
+      "tag": "security",
+      "patterns": [
+        "security",
+        "is the mall safe"
+      ],
+      "responses": [
+        "The mall is completely safe with 24/7 security and CCTV surveillance."
+      ]
+    },
+
+    {
+      "tag": "exit",
+      "patterns": [
+        "exit",
+        "way out",
+        "how to leave the mall"
+      ],
+      "responses": [
+        "Main exits are located on the ground floor near the parking area."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "thank you",
+        "goodbye"
+      ],
+      "responses": [
+        "Thank you for visiting the shopping mall. Have a great day 😊"
+      ]
+    }
+
+  ]
+}
